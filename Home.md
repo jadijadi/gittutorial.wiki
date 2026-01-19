@@ -1,3 +1,4 @@
 Welcome to the gittutorial wiki!
 
-[Folder](folder/page_inside)
+[page inside 1](folder/page_inside)
+[page inside 2](folder/page_inside2)
