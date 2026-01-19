@@ -1,3 +1,3 @@
 Welcome to the gittutorial wiki!
 
-[Folder](folder)
+[Folder](folder/page_inside)
